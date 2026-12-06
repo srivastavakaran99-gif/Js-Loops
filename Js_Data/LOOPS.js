@@ -302,3 +302,4 @@ switch (role2) {
     default:
         console.log("Unknown role");
 }
+console.log("Button clicked");
