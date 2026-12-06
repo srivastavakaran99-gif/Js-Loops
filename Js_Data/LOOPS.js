@@ -303,3 +303,5 @@ switch (role2) {
         console.log("Unknown role");
 }
 console.log("Button clicked");
+console.log("dropdown menu")
+
