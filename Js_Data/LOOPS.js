@@ -283,7 +283,7 @@ switch (role) {
         console.log("Unknown role");
 }
 console.log("**************")
-const role2 = "developer";
+const role2 = "Software developer";
 
 switch (role2) {
 
